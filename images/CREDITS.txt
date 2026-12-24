@@ -1,0 +1,27 @@
+Stock placeholder images from Unsplash (Unsplash License)
+climbing/hero.jpg  Sylvain Mauroux  https://unsplash.com/photos/WI8phMvAEMI
+climbing/ridge.jpg  Todd Diemer  https://unsplash.com/photos/fpNBYsymggk
+climbing/rock.jpg  Brad Barmore  https://unsplash.com/photos/iLK1W79UdcU
+climbing/granite.jpg  Jef Willemyns  https://unsplash.com/photos/mluUYXoTotY
+climbing/desert.jpg  NEOM  https://unsplash.com/photos/85ey1vFIwkc
+climbing/sea.jpg  Hu Chen  https://unsplash.com/photos/FZ0qzjVF_-c
+climbing/snow.jpg  Charlie Hammond  https://unsplash.com/photos/TNzYO-leDTo
+climbing/summit.jpg  Daniel Price  https://unsplash.com/photos/mCGZPYjfROM
+climbing/cliff.jpg  Michael McKay  https://unsplash.com/photos/DQS9lps3JzI
+climbing/arete.jpg  Sylvain Mauroux  https://unsplash.com/photos/m6wbWMF6p9s
+climbing/ski.jpg  Johannes Andersson  https://unsplash.com/photos/pmtllkyavOk
+climbing/canyon.jpg  Alex Moliski  https://unsplash.com/photos/1WsT-wxnaMY
+paintings/p01.jpg  Boston Public Library  https://unsplash.com/photos/s9LUPztrlig
+paintings/p02.jpg  Boston Public Library  https://unsplash.com/photos/FNGoxRZd2TA
+paintings/p03.jpg  Europeana  https://unsplash.com/photos/lOGo7WHS-LA
+paintings/p04.jpg  Smithsonian  https://unsplash.com/photos/cYd73bvnJxo
+paintings/p05.jpg  Europeana  https://unsplash.com/photos/1GryNOg91K4
+paintings/p06.jpg  Museum of New Zealand Te Papa Tongarewa  https://unsplash.com/photos/jgSiztWl7FU
+paintings/p07.jpg  Museum of New Zealand Te Papa Tongarewa  https://unsplash.com/photos/XLcPg7ni22Y
+paintings/p08.jpg  Boston Public Library  https://unsplash.com/photos/oiXLyxb5z28
+paintings/p09.jpg  Smithsonian  https://unsplash.com/photos/Yy5BXoedOlg
+paintings/p10.jpg  Smithsonian  https://unsplash.com/photos/1vWGL3z_80c
+paintings/p11.jpg  Museum of New Zealand Te Papa Tongarewa  https://unsplash.com/photos/mLo3VBYnACI
+paintings/p12.jpg  Birmingham Museums Trust  https://unsplash.com/photos/wKlHsooRVbg
+
+Photos in images/fraser/ are by Fraser McKechnie, from his UKClimbing gallery (https://www.ukclimbing.com/user/profile.php?id=317523).

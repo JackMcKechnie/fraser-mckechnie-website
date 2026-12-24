@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Gallery · Fraser McKechnie</title>
+<meta name="claude:search" content="A gallery of landscape paintings in a masonry grid with titles, medium and year. Click a painting to open a full-screen lightbox with next and previous controls.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="gallery">
+<header></header>
+<section>
+  <div class="wrap">
+    <h1>Paintings</h1>
+    <p data-site="paintingsBy"></p>
+    <p class="note">Placeholder images for now.</p>
+    <div class="paint" id="paint" style="margin-top:40px"></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Painting viewer">
+  <button class="x" aria-label="Close">×</button>
+  <button class="prev" aria-label="Previous painting">‹</button>
+  <img alt="">
+  <p></p>
+  <button class="next" aria-label="Next painting">›</button>
+</div>
+<footer></footer>
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

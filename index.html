@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Fraser McKechnie</title>
+<meta name="claude:search" content="A personal climbing website with trip reports from sea cliffs, Scottish crags and Chamonix alpine routes, plus a gallery of paintings. Photo-led layout with a full-width hero image, recent trip report cards and a strip of paintings.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header></header>
+<div class="hero">
+  <img id="hero-img" alt="Climber on a sea cliff above green water">
+  <div class="wrap">
+    <h1 data-site="tagline">Climbing trips and paintings</h1>
+    <p data-site="intro"></p>
+    <a class="btn" href="#about">About me</a>
+  </div>
+  <small id="hero-cap"></small>
+</div>
+
+<section id="trips">
+  <div class="wrap">
+    <div class="head"><h2>Latest trip reports</h2><a class="more" href="trip-reports.html">All trip reports →</a></div>
+    <div class="trips" id="latest"></div>
+  </div>
+</section>
+
+<section class="band" id="paintings">
+  <div class="wrap">
+    <div class="head"><h2>Paintings</h2><a class="more" href="gallery.html">View the gallery →</a></div>
+    <div class="strip" id="strip"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <img id="about-img" alt="Leading a trad route on grey rock">
+    <div>
+      <h2>About</h2>
+      <div id="about-text"></div>
+    </div>
+  </div>
+</section>
+<footer></footer>
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
